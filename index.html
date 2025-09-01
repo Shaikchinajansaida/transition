@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .Dropdown{
+            margin-top:4px ;
+            padding: 8px;
+            position: absolute;
+            display: none;
+
+        }
+        .child:hover .Dropdown{
+            margin-top: 4px;
+            border-top: 4px;
+            display:block;
+        }
+        .child{
+            display: inline-block;
+            margin-left: 20px;
+            padding: 8px;
+            position: relative;
+            
+
+        }
+        .parent{
+            width: 100%;
+            left: 0;
+            top: 0;
+            background-color: chartreuse;
+
+        }
+
+    </style>
+</head>
+<body>
+   <div class="parent">
+     <div class="child">Courses
+        <div class="Dropdown">
+            <p>DSA TO DEVELOPER</p>
+            <P>For working Professionals </P>
+            <p>students</p>
+            <p>full stack developers</p>
+        </div>
+
+     </div>
+     <div class="child">tutorials
+        <div class="Dropdown">
+        <p>python</p>
+        <p>java</p>
+        <p>dsa</p>
+        <p>css</p>
+        <p>html</p>
+        <p>tools</p>
+        </div>
+      
+      </div>
+      <div class="child">Practice
+         <div class="Dropdown">
+            <p>Practice coding problems</p>
+            <p>national skillup-free courses</p>
+            <p>problem of the day</p>
+         </div>
+      </div>
+      <div class="child">jobs
+        <div class="Dropdown">
+            <p>become a mentor</p>
+            <p>apply now</p>
+            <p>posts jobs</p>
+            <p>jobs updates</p>
+        </div>
+      </div>
+   </div> 
+</body>
+</html>
